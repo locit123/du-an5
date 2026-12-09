@@ -62,7 +62,6 @@ a {
 /* ===============Header================ */
 .header {
     padding-top: 20px;
-    /* background-color: rgba(226, 237, 223, 1); */
     background-color: #fff;
 }
 
@@ -139,6 +138,7 @@ a {
 .hero {
     font-family: "Public Sans", sans-serif;
     margin-top: 33px;
+    padding-bottom: 20px;
 }
 
 .hero__inner {
@@ -238,6 +238,18 @@ a {
     padding-bottom: 65px;
     position: relative;
 }
+/* decorate CENTER */
+.hero-decorate-center {
+    z-index: -1;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 340px;
+    height: 340px;
+    border-radius: 100%;
+    background-color: rgba(77, 187, 154, 1);
+    filter: blur(100px);
+}
 
 /* decorate BOTTOM */
 .hero-decorate-bottom {
@@ -272,4 +284,55 @@ a {
 
 .hero__img:nth-child(2) {
     margin-top: 78px;
+}
+/* ===============Brand================ */
+
+.brand {
+    margin-top: 40px;
+}
+
+.brand__list {
+    background-color: rgba(226, 237, 223, 1);
+    border-radius: 999px;
+    padding: 77px 121px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand__link {
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: rgba(20, 60, 60, 1);
+}
+
+.brand__item:nth-child(3) .brand__link {
+    gap: 16px;
+}
+.brand__link--gg {
+    font-weight: 500;
+    font-size: 3.1rem;
+}
+
+.brand__link--slack {
+    font-weight: 600;
+    font-size: 3.2rem;
+}
+
+.brand__link--agworld {
+    font-weight: 400;
+    font-size: 2.6rem;
+}
+
+.brand__link--riotinto {
+    font-family: "Sonsie One", system-ui;
+    font-size: 2.3rem;
+}
+
+.brand__link--heroku {
+    font-weight: 600;
+    font-size: 1.9rem;
 }
