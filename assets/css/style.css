@@ -121,6 +121,11 @@ a {
     line-height: 1.7;
 }
 
+.desc.lv2 {
+    font-size: 1.6rem;
+    line-height: 1.625;
+}
+
 /* ===============Header================ */
 .header {
     padding-top: 20px;
@@ -473,4 +478,211 @@ a {
 .service-item__desc {
     margin-top: 20px;
     max-width: 268px;
+}
+/* ===============Creative================ */
+.creative {
+    margin-top: 50px;
+    padding: 50px 0;
+}
+
+.creative__inner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.creative__media {
+    width: 52%;
+    position: relative;
+}
+
+.creative__img {
+    width: 284px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 999px;
+}
+
+.creative__img:first-child {
+    margin-top: 74px;
+}
+
+.creative-decorate {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 998;
+}
+
+.creative-decorate__body {
+    position: relative;
+}
+
+.creative-decorate__position {
+    position: absolute;
+    top: -36px;
+    left: -36px;
+}
+
+.creative-decorate-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(226, 237, 223, 1);
+    z-index: -1;
+    filter: blur(100px);
+    border-radius: 100%;
+}
+
+.creative-summary {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    font-family: "Public Sans", sans-serif;
+    width: 143px;
+    background-color: #fff;
+    box-shadow: 0 7px 54px rgba(154, 154, 154, 0.25);
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.creative-summary__title {
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+}
+
+.creative-summary__desc {
+    margin-top: 10px;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: rgba(87, 93, 94, 1);
+}
+
+.creative-summary__number {
+    margin-top: 10px;
+    display: inline-block;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: rgba(21, 36, 39, 1);
+}
+
+.creative-summary__statistical {
+    width: 100%;
+    height: 2px;
+    border-radius: 10px;
+    background-color: rgba(234, 234, 234, 1);
+    position: relative;
+}
+
+.creative-summary__statistical::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    content: "";
+    display: inline-block;
+    width: 40px;
+    height: 100%;
+    border-radius: inherit;
+    background-color: rgba(131, 161, 125, 1);
+}
+
+.creative-summary__load {
+    margin-top: 8px;
+    display: block;
+    text-align: end;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: rgba(21, 36, 39, 1);
+}
+
+.creative-summary__radio {
+    margin: 6px 0;
+    width: 11px;
+    height: 11px;
+    background-color: rgba(234, 234, 234, 1);
+    border-radius: 100%;
+    position: relative;
+}
+
+.creative-summary__radio::before {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 5px;
+    height: 5px;
+    border-radius: inherit;
+    background-color: rgba(20, 60, 60, 1);
+}
+
+.creative-summary__group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.creative-summary__subtitle {
+    font-weight: 500;
+    line-height: 1.4;
+    font-size: 1rem;
+    color: rgba(21, 36, 39, 1);
+}
+
+.creative-summary__avatars {
+    display: flex;
+    align-items: center;
+}
+
+.creative-summary__avatar:first-child {
+    margin: 0;
+}
+
+.creative-summary__avatar {
+    display: block;
+    margin-left: -6px;
+    border-radius: 100%;
+    width: 16px;
+    height: 16px;
+    border: 1px solid rgba(255, 255, 255, 1);
+    object-fit: cover;
+}
+
+.creative__images {
+    gap: 20px;
+    display: flex;
+}
+
+.creative__content {
+    width: 42%;
+    flex-shrink: 0;
+}
+
+.creative__heading {
+    margin-top: 30px;
+}
+
+.creative__desc {
+    margin-top: 17px;
+}
+
+.creative__group {
+    margin-top: 44px;
+    display: flex;
+    align-items: center;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(131, 161, 125, 1);
+}
+
+.creative__number {
+    font-weight: 600;
+    font-size: 4.2rem;
+    line-height: 1.23;
+    color: rgba(21, 36, 39, 1);
+    margin-right: 24px;
 }
