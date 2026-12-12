@@ -922,3 +922,101 @@ a {
     text-align: center;
     max-width: 286px;
 }
+/* ===============Resources================ */
+.resources {
+    margin-top: 13px;
+    padding: 50px 0;
+}
+
+.resources__row {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.resources__heading {
+    width: 50%;
+}
+
+.resources__desc {
+    width: 36%;
+}
+
+.resources__list {
+    margin-top: 90px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 30px;
+}
+
+.resources-item:hover .resources-item__info {
+    box-shadow: 0 12px 74px rgba(91, 91, 91, 0.25);
+    padding: 26px 28px 10px;
+}
+
+.resources-item:hover .resources-item__btn {
+    color: #fff;
+    background-color: rgba(20, 60, 60, 1);
+}
+
+.resources-item:hover .resources-item__thumb {
+    transform: scale(1.1);
+}
+.resources-item__image {
+    border-radius: 20px 20px 0 0;
+
+    height: 317px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.resources-item__thumb {
+    transition: 0.25s;
+    display: block;
+    width: 100%;
+    height: inherit;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.resources-item__info {
+    transition: 0.25s;
+    padding-top: 26px;
+    background-color: #fff;
+    border-radius: 0 0 20px 20px;
+}
+
+.resources-item__btn {
+    transition: 0.25s;
+    outline: none;
+    min-width: 107px;
+    height: 26px;
+    background-color: rgba(226, 237, 223, 1);
+    border-radius: 99px;
+    border-color: transparent;
+    font-weight: 500;
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 1);
+    cursor: pointer;
+    text-align: center;
+}
+
+.resources-item__desc {
+    font-weight: 600;
+    margin-top: 12px;
+    color: rgba(20, 60, 60, 1);
+    border-bottom: 1px solid rgba(196, 196, 196, 1);
+    padding-bottom: 42px;
+    max-height: 90px;
+}
+
+.resources-item__date {
+    margin-top: 16px;
+    display: block;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.2;
+    color: rgba(87, 93, 94, 1);
+    text-align: end;
+}
